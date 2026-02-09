@@ -1,0 +1,1 @@
+export type OpenState = "closed" | "openVertical" | "openHorizontal";
